@@ -22,9 +22,8 @@ artifacts/
 data/raw_data/
 
 ## Results
-Metric  Naive   Model   Improvement
-MAE     2.49    2.26    -9.5%
-RMSE    4.31    3.95    -8.4%
+Naive MAE: 2.49    Model MAE: 2.26  -9.5%
+Naive RSME: 4.31   Naive RSME: 3.95  -8.4%
 
 ## Data
 AQS: EPA Air Quality System daily means (PM2.5)
